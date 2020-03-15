@@ -15,6 +15,7 @@ The COVID-19 global pandemic is approaching. Health authorities estimate that we
 We need your participation as a contributor. Help us figure out what is needed, how to make it, and how to get it to medical professionals. We especially need the council and knowledge of medical professionals, but _everyone_ is welcome and encouraged to participate.
 
 Get started right now:
+* Watch and Star this project
 * Log an Issue
 * Contribute to the Wiki
 * Upload files to the Code area
