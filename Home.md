@@ -1,8 +1,6 @@
 # Welcome to OpenIntubator
 An open source hardware project to allow makers and the public to assemble intubation kits that could be used by medical professionals.
 
-**YOU CAN HELP** We need your participation as a contributor. Help us figure out what is needed, how to make it, and how to get it to medical professionals. We especially need the council and knowledge of medical professionals, but _everyone_ is welcome and encouraged to participate.
-
 ## Why is this Needed?
 The COVID-19 global pandemic is approaching. Health authorities estimate that we will have a shortage of lifesaving intubation devices/materials to meet the needs of those most severely affected. 
 
@@ -12,3 +10,11 @@ The COVID-19 global pandemic is approaching. Health authorities estimate that we
 * Publish step-by-step instructions for the assembly of these items.
 * Assist those undertaking builds.
 * Help coordinate delivery of assembled items to medical facilities.
+
+## YOU CAN HELP
+We need your participation as a contributor. Help us figure out what is needed, how to make it, and how to get it to medical professionals. We especially need the council and knowledge of medical professionals, but _everyone_ is welcome and encouraged to participate.
+
+Get started right now:
+* Log an Issue
+* Contribute to the Wiki
+* Upload files to the Code area
