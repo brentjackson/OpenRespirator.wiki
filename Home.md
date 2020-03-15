@@ -16,6 +16,7 @@ We need your participation as a contributor. Help us figure out what is needed, 
 
 Get started right now:
 * Watch and Star this project
+* Email contribute@openintubator.org to be added as a collaborator on this project.
 * Log an Issue
 * Contribute to the Wiki
 * Upload files to the Code area
