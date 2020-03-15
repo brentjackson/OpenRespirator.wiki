@@ -15,3 +15,7 @@ Srinivas Murthy, MD, CM, MHSc1; Charles D. Gomersall, MBBS2; Robert A. Fowler, M
 JAMA Insights  
 https://jamanetwork.com/journals/jama/fullarticle/2762996  
 Care for COVID-19 patients. Surge Prepartion section cites strain on lifesaving interventions, such as ventilators.
+* **Intubation and Mechanical Ventilation** (video)  
+Covenant Health
+https://www.youtube.com/watch?v=FtJr7i7ENMY  
+Overview of intubation procedure designed for patient education.
