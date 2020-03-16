@@ -1,0 +1,10 @@
+A few stories documenting the needs, with respect to the Corona virus pandemic:
+
+* **As The Pandemic Spreads, Will There Be Enough Ventilators?**  
+Patti Neighmond  
+Heard on Weekend Edition Saturday, March 14, 20207:00 AM ET  
+Patti Neighmond  
+NPR  
+https://www.npr.org/sections/health-shots/2020/03/14/815675678/as-the-pandemic-spreads-will-there-be-enough-ventilators  
+States that with even as many as 62,000 ventilators in US hospitals, and 10,000 more in reserve, this may not be enough.  
+(n.b., although this is US-centric reporting, the need and our project is global in scope.)
