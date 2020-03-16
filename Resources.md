@@ -37,3 +37,8 @@ Boston University, School of Medicine
 Proceedings of the 2010 Design of Medical Devices Conference, DMD2010  
 https://web.mit.edu/2.75/projects/DMD_2010_Al_Husseini.pdf  
 Found courtesy of a post to OpenVentilator @ Twitter.
+* **'Pandemic ventilator' could offer solution in potential 'worst case' coronavirus scenario**  
+Colin Butler  
+CBC News  
+https://www.cbc.ca/news/canada/london/pandemic-ventilator-coronvirus-hospitals-1.5493830  
+Prototype for a DIY ventilator.
