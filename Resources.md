@@ -26,3 +26,14 @@ https://en.wikipedia.org/wiki/Tracheal_intubation
 US NIH  
 https://www.nhlbi.nih.gov/health-topics/ventilatorventilator-support  
 Concise basics about ventilators.
+* **OpenVentilator @ Twitter**  
+https://twitter.com/openventilator  
+Found this while trying to get the word out. Seems like an opportunity to combine forces.
+* **Design and Prototyping of a Low-cost Portable Mechanical**
+**Ventilator**  
+Abdul Mohsen Al Husseini, Heon Ju Lee, Justin Negrete, Stephen Powelson, Amelia Servi, Alexander Slocum, Jussi Saukkonen  
+Massachusetts Institute of Technology, Department of Mechanical Engineering  
+Boston University, School of Medicine  
+Proceedings of the 2010 Design of Medical Devices Conference, DMD2010  
+https://web.mit.edu/2.75/projects/DMD_2010_Al_Husseini.pdf  
+Found courtesy of a post to OpenVentilator @ Twitter.
