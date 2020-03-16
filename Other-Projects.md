@@ -6,7 +6,8 @@ We are working on medical devices, such as open source ventilators, to have a fa
 https://www.3dprintingmedia.network/covid-19-3d-printed-valve-for-reanimation-device/
 * **Pandemic Ventilator Project**  
 https://panvent.blogspot.com/
-Seems to be the same as Project Open Air.
+Seems to be the same as Project Open Air.  
+Also found at https://www.instructables.com/id/The-Pandemic-Ventilator/
 * **COVID-19: How can we help with the ventilator shortage?**  
 Renata
 ProjectBoard  
