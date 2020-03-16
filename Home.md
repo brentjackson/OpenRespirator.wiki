@@ -1,5 +1,5 @@
-# Welcome to OpenIntubator
-An open source hardware project to allow makers and the public to assemble intubation kits that could be used by medical professionals.
+# Welcome to OpenRespirator
+An open source hardware project to allow makers and the public to assemble mechanical respirators (aka. Ventilators) and/or intubation kits that could be used by medical professionals.
 
 ## Why is this Needed?
 The COVID-19 global pandemic is approaching. Health authorities estimate that we will have a shortage of lifesaving intubation devices/materials to meet the needs of those most severely affected. 
@@ -16,7 +16,7 @@ We need your participation as a contributor. Help us figure out what is needed, 
 
 Get started right now:
 * Watch and Star this project
-* Email contribute@openintubator.org to be added as a collaborator on this project.
+* Email contribute@openrespirator.org to be added as a collaborator on this project.
 * Log an Issue
 * Contribute to the Wiki
 * Upload files to the Code area
