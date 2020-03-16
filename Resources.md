@@ -53,3 +53,7 @@ Johns Hopkins Emergency Medicine Resident PGY-3
 Twitter: @julianbotta  
 https://docs.google.com/document/d/1FNPwrQjB1qW1330s5-S_-VB0vDHajMWKieJRjINCNeE/edit  
 Perhaps a good source of requirements. Open to edits and comments.
+* **Corona Virus Tech Handbook**  
+https://coronavirustechhandbook.com/
+Sub-document on ventilators: https://docs.google.com/document/d/1HRrUwpSi63hV8UqEYumJZ29v8obkdWyQW0QgOiybgrQ/edit#heading=h.abb7jnjb11f1
+In depth focus on respirator equipment. Good requirements source. Cross linking to other projects.
