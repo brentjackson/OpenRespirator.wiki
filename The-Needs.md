@@ -10,4 +10,8 @@ States that with even as many as 62,000 ventilators in US hospitals, and 10,000 
 (n.b., although this is US-centric reporting, the need and our project is global in scope.)
 * **Ventilator Shortage: Boris Asks Manufacturers to Switch Production to Help NHS**  
 https://www.breitbart.com/europe/2020/03/15/boris-calls-on-manufacturers-to-build-ventilators-to-help-nhs/  
-(Grain of salt here... Breightbart isn't reknowned as a reliable news source.)
+(N.B Breightbart isn't well knowned as a reliable news source.)
+* **COVID-19: Can You Help Solve the Ventilator Shortage?**  
+DESIGNER EDGE Moonshots  
+engineering.com   
+https://www.engineering.com/DesignerEdge/DesignerEdgeArticles/ArticleID/20035/COVID-19-Can-You-Help-Solve-the-Ventilator-Shortage.aspx#.Xm8YDzeJTYw.twitter
