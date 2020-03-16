@@ -7,5 +7,9 @@ https://www.3dprintingmedia.network/covid-19-3d-printed-valve-for-reanimation-de
 * **Pandemic Ventilator Project**  
 https://panvent.blogspot.com/
 Seems to be the same as Project Open Air.
+* **COVID-19: How can we help with the ventilator shortage?**  
+Renata
+ProjectBoard  
+https://projectboard.engineering.com/project/covid-19-how-can-we-help-with-the-ventilator-shortage
 
 (No egos here, we need to do what is best for all.)
