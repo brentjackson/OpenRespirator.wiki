@@ -1,5 +1,5 @@
 # Welcome to OpenRespirator
-An open source hardware project to allow makers and the public to assemble mechanical respirators (aka. Ventilators) and/or intubation kits that could be used by medical professionals.
+An open source hardware project to allow makers and the public to assemble mechanical respirators (aka. "Ventilators", "breathing machines") and/or intubation kits that could be used by medical professionals.
 
 ## Why is this Needed?
 The COVID-19 global pandemic is approaching. Health authorities estimate that we will have a shortage of lifesaving intubation devices/materials to meet the needs of those most severely affected. 
