@@ -42,3 +42,8 @@ Colin Butler
 CBC News  
 https://www.cbc.ca/news/canada/london/pandemic-ventilator-coronvirus-hospitals-1.5493830  
 Prototype for a DIY ventilator.
+* **COVID-19 How to Use One Ventilator to Save Multiple Lives** (video)  
+Charlene Babcock  
+US CDC  
+https://www.youtube.com/watch?v=uClq978oohY&feature=youtu.be&fbclid=IwAR1EFEdzrgi_tBkvlPg02oBhJt5KDzpm-dqPHxO_1tDy5lW-sLXTbVjNEjk  
+Implication... perhaps simply producing the t-tube splitters and tubing extenders would be sufficient to overcome shortages.
