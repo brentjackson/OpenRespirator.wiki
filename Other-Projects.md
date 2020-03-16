@@ -12,5 +12,10 @@ Also found at https://www.instructables.com/id/The-Pandemic-Ventilator/
 Renata
 ProjectBoard  
 https://projectboard.engineering.com/project/covid-19-how-can-we-help-with-the-ventilator-shortage
+* **Open Source Low Resource Ambu-Bag Ventilator**  
+Trevor Smale  
+https://gitlab.com/TrevorSmale/low-resource-ambu-bag-ventilor  
+Just scanning, this seems perhaps similar in design to the MIT/Boston U paper listed in resources. 
+Leverages/converts manual respirator... which, itself, might be in short supply?
 
 (No egos here, we need to do what is best for all.)
