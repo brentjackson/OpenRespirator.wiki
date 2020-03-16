@@ -19,6 +19,10 @@ Care for COVID-19 patients. Surge Prepartion section cites strain on lifesaving 
 Covenant Health
 https://www.youtube.com/watch?v=FtJr7i7ENMY  
 Overview of intubation procedure designed for patient education.
-* Tracheal intubation  
+* **Tracheal intubation**  
 Wikipedia
 https://en.wikipedia.org/wiki/Tracheal_intubation
+* **Ventilator/Ventilator Support**  
+US NIH  
+https://www.nhlbi.nih.gov/health-topics/ventilatorventilator-support  
+Concise basics about ventilators.
