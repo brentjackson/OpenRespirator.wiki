@@ -41,7 +41,7 @@ Found courtesy of a post to OpenVentilator @ Twitter.
 Colin Butler  
 CBC News  
 https://www.cbc.ca/news/canada/london/pandemic-ventilator-coronvirus-hospitals-1.5493830  
-Prototype for a DIY ventilator.
+Prototype for a DIY ventilator, also found at https://www.instructables.com/id/The-Pandemic-Ventilator/
 * **COVID-19 How to Use One Ventilator to Save Multiple Lives** (video)  
 Charlene Babcock  
 US CDC  
