@@ -47,3 +47,9 @@ Charlene Babcock
 US CDC  
 https://www.youtube.com/watch?v=uClq978oohY&feature=youtu.be&fbclid=IwAR1EFEdzrgi_tBkvlPg02oBhJt5KDzpm-dqPHxO_1tDy5lW-sLXTbVjNEjk  
 Implication... perhaps simply producing the t-tube splitters and tubing extenders would be sufficient to overcome shortages.
+* **Specifications for simple open source mechanical ventilator**  
+Julian Botta  
+Johns Hopkins Emergency Medicine Resident PGY-3  
+Twitter: @julianbotta  
+https://docs.google.com/document/d/1FNPwrQjB1qW1330s5-S_-VB0vDHajMWKieJRjINCNeE/edit  
+Perhaps a good source of requirements. Open to edits and comments.
