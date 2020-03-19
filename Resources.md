@@ -57,3 +57,9 @@ Perhaps a good source of requirements. Open to edits and comments.
 https://coronavirustechhandbook.com/
 Sub-document on ventilators: https://docs.google.com/document/d/1HRrUwpSi63hV8UqEYumJZ29v8obkdWyQW0QgOiybgrQ/edit#heading=h.abb7jnjb11f1
 In depth focus on respirator equipment. Good requirements source. Cross linking to other projects.
+* **Low-Cost Open Source Ventilator**  
+Johnny Lee  
+via GitHub  
+https://github.com/jcl5m1/ventilator  
+(suggested by Morris Winkler)  
+Conversion of low-cost CPAP device to rudimentary ventilator.
