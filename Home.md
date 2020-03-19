@@ -1,3 +1,5 @@
+Join our [Slack workspace](https://join.slack.com/t/openrespiratororg/shared_invite/zt-cyc4czc7-wGfjzBdBG5x6RtnrHrsQMw) for interactive discussions and coordination.
+
 # Welcome to OpenRespirator
 This is an open source hardware project to allow makers and the public to assemble mechanical respirators (aka. "Ventilators", "breathing machines") and/or intubation kits that could be used by medical professionals.
 
